@@ -1,0 +1,14 @@
+{
+  "name": "financial-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Multi-Source Financial Portfolio Aggregator Backend",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  }
+}
